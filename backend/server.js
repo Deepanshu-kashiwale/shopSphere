@@ -2,6 +2,7 @@ import express from "express"
 import cors from "cors"
 import mongoose from "mongoose"
 import dotenv from "dotenv"
+import productRoutes from "./routes/productRoutes.js";
 
 //load env variables
 dotenv.config()
@@ -16,8 +17,9 @@ app.use(cors({
 
 app.use(express.json());
 
-//first api end point
+app.use("/api/products",productRoutes);
 
+//first api end point
 app.get("/api/health",(req,res)=>{
     res.status(200).json({
         success:true,
