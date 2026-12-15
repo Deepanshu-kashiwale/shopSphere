@@ -6,7 +6,7 @@ function ProductCard({ product}){
         <div className="product-card">
             <img
                 src={product.image || "https://via.placeholder.com/150"}
-                classNAme="card-img-top"
+                className="card-img-top"
                 alt={product.name}
                 style={{
                     height: "200px",

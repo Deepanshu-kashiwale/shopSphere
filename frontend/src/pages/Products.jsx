@@ -233,7 +233,7 @@ function Products(){
             ) : Error ? (
 
                 <div className="alert alert-danger">
-                    {error}
+                    {Error}
                 </div>
 
             ) : products.length === 0 ? (
@@ -267,7 +267,7 @@ function Products(){
             {/*Pagination*/}
 
             {!Loading && !Error && products.length > 0 && (
-                <div clasName="d-flex justify-content-center align-items-center gap-3 my-5">
+                <div className="d-flex justify-content-center align-items-center gap-3 my-5">
                     <button
                         className="btn btn-outline-dark"
                         disabled={page <= 1}
@@ -276,9 +276,9 @@ function Products(){
                         Previous
                     </button>
 
-                    <snap>
+                    <span>
                         Page {page} of {totalPages}
-                    </snap>
+                    </span>
 
                     <button
                         className ="btn btn-outlinr-dark"
