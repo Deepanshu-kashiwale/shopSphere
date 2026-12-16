@@ -14,14 +14,14 @@ export const getProducts=async(params={})=>{
         Object.entries(params).filter(
             ([, value])=>value !== "" && value !== null && value !==undefined
         )
-    )
+    );
     const response=await API.get("/products",{params:cleanParams
     });
     return response.data;
 }   
 
 //fetch single product
-export const getProductId=async(id)=>{
+export const getProductById=async(id)=>{
     const response=await API.get(`/products/${id}`);
     return response.data;
 }

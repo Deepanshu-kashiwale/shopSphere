@@ -2,6 +2,9 @@ import {Link } from "react-router-dom";
 import { FaShoppingCart } from "react-icons/fa";
 
 function ProductCard({ product}){
+    console.log("Product received:", product);
+    console.log("Product ID:", product?._id);
+
     return(
         <div className="product-card">
             <img
@@ -21,7 +24,7 @@ function ProductCard({ product}){
                 <h5 className="text-success fw-bold"> ₹{product.price.toLocaleString("en-IN")}</h5>
                 <p className="small" >Stock: {product.stock}</p>
                 <div className="mt-auto">
-                    <Link to={`/products/${product.id}`} className="me-2">
+                    <Link to={`/products/${product._id}`} className="me-2">
                         <FaShoppingCart className="me2"/>
                     </Link>
                 </div>
